@@ -124,7 +124,7 @@ Documentation: [https://open-meteo.com/en/docs](https://open-meteo.com/en/docs)
 | **Architecture** | Medium | Proper component structure, separation of concerns |
 | **Responsiveness** | Medium | Works across device sizes |
 | **Error Handling** | Medium | Graceful handling of edge cases and API failures |
-| **TypeScript Usage** | Medium | Proper typing, no `any` (React/Vue) |
+| **TypeScript Usage** | Medium | Proper typing
 | **UI/UX** | Low | Functional design; visual polish is secondary |
 
 **Note**: A working application with basic styling is valued over a polished UI with broken functionality.
