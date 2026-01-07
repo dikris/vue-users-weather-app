@@ -35,7 +35,7 @@ const error = computed(() => usersStore.error)
 <style scoped>
 .users__grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: 120px;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 40px;
 }
 </style>

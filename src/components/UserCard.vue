@@ -19,7 +19,7 @@ const goToDetails = () => {
 </script>
 
 <template>
-  <article class="card" @click="goToDetails">
+  <article class="card shadow" @click="goToDetails">
     <img
         class="card__avatar"
         :src="user.avatar"
@@ -45,11 +45,27 @@ const goToDetails = () => {
 
 <style scoped>
 .card {
-  cursor: pointer;
-  transition: transform 0.2s ease;
+  max-width: 320px;
+  height: 360px;
+  border-radius: 20px;
+  background: #f5f5f5;
+  position: relative;
+  padding: 1.8rem;
+  border: 1px solid #c3c6ce;
+  transition: 0.5s ease-out;
+  overflow: visible;
+  color: black;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 .card:hover {
-  transform: translateY(-4px);
+    box-shadow: 0px 0px 30px 1px rgba(0, 141, 255, 0.96);
+}
+.card__avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
 }
 </style>
-`

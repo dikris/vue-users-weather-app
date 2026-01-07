@@ -30,7 +30,7 @@ const goBack = () => {
 
 <template>
   <div v-if="user">
-    <button @click="goBack">← Back to Users</button>
+    <button class="btn" @click="goBack">← Back to Users</button>
 
     <div class="user-detail">
       <img :src="user.avatar" :alt="user.name" class="user-detail__avatar" />
@@ -78,7 +78,6 @@ const goBack = () => {
 }
 
 .user-detail__forecast {
-  width: 100%;
   margin-top: 24px;
 }
 
@@ -88,9 +87,29 @@ const goBack = () => {
   overflow-x: auto;
 }
 
-.forecast-item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+.btn {
+  padding: 12.5px 30px;
+  border: 0;
+  border-radius: 100px;
+  background-color: #2ba8fb;
+  color: #ffffff;
+  font-weight: Bold;
+  transition: all 0.5s;
+  -webkit-transition: all 0.5s;
+  text-align: start !important;
+  margin-bottom: 20px;
+}
+
+.btn:hover {
+  background-color: #6fc5ff;
+  box-shadow: 0 0 20px #6fc5ff50;
+  transform: scale(0.98);
+}
+
+.btn:active {
+  background-color: #3d94cf;
+  transition: all 0.25s;
+  -webkit-transition: all 0.25s;
+  box-shadow: none;
 }
 </style>
