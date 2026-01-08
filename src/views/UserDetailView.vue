@@ -63,18 +63,13 @@ const goBack = () => {
 .user-detail {
   display: flex;
   flex-direction: column;
-  align-items: center;
   gap: 16px;
 }
 
 .user-detail__avatar {
-  width: 120px;
-  height: 120px;
+  width: 200px;
+  height: 200px;
   border-radius: 50%;
-}
-
-.user-detail__info {
-  text-align: center;
 }
 
 .user-detail__forecast {
@@ -85,6 +80,9 @@ const goBack = () => {
   display: flex;
   gap: 12px;
   overflow-x: auto;
+  align-items: center;
+  flex: 0 0 auto;
+  scroll-snap-align: start;
 }
 
 .btn {
@@ -112,4 +110,10 @@ const goBack = () => {
   -webkit-transition: all 0.25s;
   box-shadow: none;
 }
+@media (max-width: 768px) {
+  .forecast-list {
+    gap: 8px;
+  }
+}
+
 </style>

@@ -67,5 +67,6 @@ const goToDetails = () => {
   width: 120px;
   height: 120px;
   border-radius: 50%;
+  box-shadow: 0px 0px 2px 1px rgba(0, 141, 255, 0.96);
 }
 </style>

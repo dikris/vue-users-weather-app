@@ -16,7 +16,17 @@ const router = createRouter({
             component: UserDetailView,
             props: true
         }
-    ]
+    ],
+    scrollBehavior(to, from, savedPosition) {
+        if (to.name === 'user-detail') {
+            return {
+                top: 0,
+                behavior: 'smooth'
+            }
+        }
+
+        return savedPosition || {}
+    }
 })
 
 export default router
